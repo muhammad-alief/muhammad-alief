@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Muhammad Alief 👋 -  ![Visitor](https://komarev.com/ghpvc/?username=muhammad-alief&style=for-the-badge&&abbreviated=true)
+[![Top Language](https://github-readme-stats-neon-eight-66.vercel.app/api/top-langs/?username=muhammad-alief&layout=compact&theme=radical&hide_border=true&hide=html,css)](https://github.com/muhammad-alief/github-readme-stats)
 
-<!--
-**muhammad-alief/muhammad-alief** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech Stack
+- **Languages**: Kotlin, Java, Dart/Flutter, Python, JavaScript/TypeScript, PHP
+- **Cybersecurity Tools**: JADX, Burp Suite, Frida, Objection, Ghidra, APKTool, Wireshark, Nmap, Metasploit
+- **Infra**: Proxmox, Docker, Google Cloud, Vercel
 
-Here are some ideas to get you started:
+## 🔥 Currently Working On
+- 🚀 Compose Multiplatform mobile app (Kotlin Multiplatform shared UI for Android/iOS)
+- 📱 Flutter apps
+- 🐛 Bug bounties
+- 🖥️ Customizing my Homelab
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+**Connect**: [LinkedIn](https://linkedin.com/) | [TryHackMe](https://tryhackme.com/p/Crashek)
